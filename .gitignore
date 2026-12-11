@@ -1,0 +1,24 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Mocap data - sensitive and large, never commit
+*.bvh
+*.fbx
+*.motive
+*.tak
+*.c3d
+*.obj
+*.mp4
+*.csv
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# CSV files are NOT ignored for now
